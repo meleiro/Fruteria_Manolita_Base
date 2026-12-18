@@ -1,7 +1,0 @@
-FRUTERÍA MANOLITA — PRÁCTICA CSS
-
-Abre index.html en el navegador y estilos.css en tu editor.
-Resuelve los 19 TODO en orden. No modifiques el HTML.
-Entrega la carpeta completa con el CSS resuelto.
-Las cuatro ilustraciones SVG son locales y originales; no se necesita Internet.
-Consulta opcional: https://developer.mozilla.org/es/docs/Web/CSS
