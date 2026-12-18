@@ -1,0 +1,187 @@
+/* =====================================================
+   FRUTERÍA MANOLITA — PRÁCTICA DE CSS
+   Docente: José Manuel Villar Ferradal
+   =====================================================
+   Completa cada TODO escribiendo las reglas debajo del comentario.
+   Trabaja exclusivamente en este archivo. El HTML y las imágenes
+   ya están preparados. No uses JavaScript, Flexbox, Grid, frameworks,
+   pseudoclases ni estilos en línea. Guarda y comprueba cada ejercicio.
+   Cuando se indique ampliar una regla, modifica la ya existente.
+   ===================================================== */
+
+/* TODO 01 — CONFIGURACIÓN GENERAL
+
+   Selecciona todos los elementos con el selector universal. Establece
+   el modelo de caja que incluye padding y borde en las dimensiones
+   declaradas.
+*/
+
+
+
+/* TODO 02 — ESTILOS GENERALES
+
+   Selecciona el cuerpo. Fondo #f7f3e8, texto #444444, familia Arial,
+   Helvetica y sans-serif, tamaño 18px, altura de línea 1.6 y margen
+   exterior 0.
+*/
+
+
+
+/* TODO 03 — TÍTULOS
+
+   Crea tres reglas de etiqueta: h1 de 3rem, blanco y centrado; h2 de
+   2rem, verde oscuro y centrado; h3 de 1.5rem y marrón. Calcula sus
+   tamaños si la raíz mide 16px.
+*/
+
+
+
+/* TODO 04 — PÁRRAFOS
+
+   Aplica a todos los párrafos color #333333, tamaño 1.1rem y altura de
+   línea 1.8. Observa qué propiedades dejan de heredarse del cuerpo.
+*/
+
+
+
+/* TODO 05 — CABECERA: ETIQUETA E ID
+
+   Aplica a header un fondo lightgreen. Después selecciona el
+   identificador cabecera: fondo #24543b, texto blanco, alineación
+   centrada y espacio interior de 40px. Comprueba qué fondo prevalece.
+*/
+
+
+
+/* TODO 06 — DEGRADADO
+
+   En la regla del identificador cabecera añade una imagen de fondo
+   generada mediante un degradado lineal de 135 grados entre #24543b y
+   #477b38. Conserva el color de respaldo.
+*/
+
+
+
+/* TODO 07 — MARCA Y ESLOGAN
+
+   Usa selectores de clase. Marca: color #fff2c2, tamaño 1.1rem y
+   cursiva. Eslogan: color #ffffff, tamaño 1.5rem, estilo normal y
+   alineación a la derecha.
+*/
+
+
+
+/* TODO 08 — MENÚ
+
+   Selecciona nav. Fondo #244b32, contenido centrado, espacio interior
+   20px y margen exterior 15px.
+*/
+
+
+
+/* TODO 09 — ENLACES DEL MENÚ
+
+   Usa un selector descendiente para los enlaces dentro de nav. Texto
+   blanco sin subrayado, fondo #376b43, margen 8px, padding 10px,
+   comportamiento inline-block y esquinas de 6px. Comprueba que el
+   enlace de contacto no cambia.
+*/
+
+
+
+/* TODO 10 — ARTÍCULOS
+
+   Selecciona todos los article. Fondo blanco, padding 20px y margen
+   15px.
+*/
+
+
+
+/* TODO 11 — TARJETAS
+
+   Selecciona la clase tarjeta. Fondo #fffdf6, padding 25px, margen
+   20px, borde continuo de 2px y color #34543a. Redondea las esquinas
+   con radios 12px, 24px, 32px y 40px en sentido horario desde la
+   superior izquierda.
+*/
+
+
+
+/* TODO 12 — DIMENSIONES Y MODELO DE CAJA
+
+   En la regla de las tarjetas establece una anchura de 300px. Comprueba
+   el modelo border-box. Calcula el ancho del contenido y el espacio
+   horizontal con márgenes. Prueba temporalmente content-box y recupera
+   border-box. Añade una anchura máxima de 100% para limitar la caja;
+   recuerda que el margen queda fuera.
+*/
+
+
+
+/* TODO 13 — SOMBRAS
+
+   Añade a las tarjetas una sombra negra con desplazamiento horizontal
+   0, vertical 8px, desenfoque 12px y opacidad del 20%. Utiliza rgba().
+   Prueba un desplazamiento vertical negativo y recupera el original.
+*/
+
+
+
+/* TODO 14 — IMÁGENES
+
+   Selecciona solo las imágenes descendientes de tarjeta. Anchura 200px,
+   altura automática, anchura máxima 100%, borde continuo de 1px gris
+   claro, esquinas de 15px. Haz que se comporten como bloques y
+   céntralas mediante márgenes horizontales automáticos y verticales de
+   0.
+*/
+
+
+
+/* TODO 15 — PRECIOS
+
+   Selecciona la clase precio. Color verde oscuro, tamaño 1.5rem y texto
+   centrado. Comprueba que también cambia el precio de la cesta.
+*/
+
+
+
+/* TODO 16 — CONTENIDO PRINCIPAL
+
+   Selecciona main. Anchura máxima de 1200px, márgenes verticales de 0 y
+   horizontales automáticos, padding 20px. Reduce la ventana y compara
+   max-width con width temporalmente.
+*/
+
+
+
+/* TODO 17 — PIE DE PÁGINA
+
+   Selecciona footer. Fondo #244b32, texto blanco, contenido centrado y
+   padding 20px. Utiliza un selector descendiente para que los párrafos
+   del pie sean blancos y otro para que su enlace sea #fff2c2.
+*/
+
+
+
+/* TODO 18 — CASCADA Y ESPECIFICIDAD
+
+   Prueba dos reglas h1 con colores diferentes y comprueba cuál gana.
+   Intercambia temporalmente header y la regla de ID. Compara article
+   con tarjeta. Explica por qué los párrafos del pie necesitan su propia
+   regla. Elimina las reglas de prueba y conserva el diseño final.
+*/
+
+
+
+/* TODO 19 — RETO FINAL
+
+   Personaliza los colores y radios manteniendo un contraste legible.
+   Prueba las diferencias entre margin y padding, entre block e inline-
+   block, y entre px y rem. Comprueba el modelo de caja con las
+   herramientas del navegador. No utilices propiedades nuevas ni
+   modifiques el HTML.
+*/
+
+
+
